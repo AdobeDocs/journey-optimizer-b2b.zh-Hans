@@ -1,6 +1,6 @@
 ---
 title: 参与概述仪表板
-description: 在Journey Optimizer B2B Edition中通过交互式图表和趋势分析监控客户、购买团体和人员的实时参与量度。
+description: 在参与概述仪表板中了解活动和过滤器如何确定客户、购买组和人员的参与和非参与计数。
 feature: Dashboards, Engagement
 role: User
 exl-id: 46363ed8-755a-4368-b53c-0b3629b64934
@@ -30,14 +30,14 @@ topic_v2:
     internal-label: Insights
   - id: b5520579-b31f-4df7-9281-f0d9f91e2edc
     internal-label: Customer engagement
-source-git-commit: 21fbce544faf291ad01a3301a9981add95442097
+source-git-commit: 0bc88b797fe052d0e103d556c3dbacf1c651f558
 workflow-type: tm+mt
-source-wordcount: '561'
-ht-degree: 6%
+source-wordcount: '693'
+ht-degree: 5%
 ---
 # 参与概述仪表板
 
-此仪表板提供参与度的全面视图，并通过快照圆环图和随时间变化的趋势显示折线图展示帐户和个人交互的实时量度。 它有助于您有效地监控和制定参与策略。
+使用[!DNL Adobe Journey Optimizer B2B Edition]中的参与度概述仪表板监控跨帐户、购买组和人员的参与度。 圆环图显示参与状态的摘要，折线图显示随时间发生的变化。
 
 要访问&#x200B;_参与仪表板_，请在左侧导航中选择&#x200B;**[!UICONTROL 仪表板]**&#x200B;项目。 然后选择页面顶部的&#x200B;**[!UICONTROL 参与]**&#x200B;选项卡。
 
@@ -45,23 +45,38 @@ ht-degree: 6%
 
 ![参与仪表板](./assets/engagement-dashboard.png){width="800" zoomable="yes"}
 
-## 按客户/购买群体/人员列出的参与度
+## 功能板填充规则 {#dashboard-population}
 
-圆形图将客户、购买团体或人员分为参与和非参与类别。 中心图显示每个类别中的总数，直观地了解总体参与情况。
+仪表板计算不同帐户、购买群组，以及活动与所选日期范围和属性筛选器相匹配的人员。 计数会排除已删除的记录，并需要相关的活动关系。
+
+相符记录分类如下：
+
+* **[!UICONTROL 参与]**：在选定报告期间至少具有一个符合条件的入站参与活动的记录。
+* **[!UICONTROL 未参与]**：在该期间具有匹配活动但没有符合条件的入站参与活动的记录。
+
+[!UICONTROL 未参与]计数不包括数据库中的每个非活动记录。 记录必须具有匹配选定日期范围的活动，以及要显示在任一类别中的过滤器。
+
+这些分类与[参与度分数](../buying-groups/engagement-scores.md)不同，后者使用加权活动和角色计算数值分数。 仪表板使用报告期间的符合条件活动，而不是数字分数阈值。
+
+与[Web参与仪表板](./web-engagement-dashboard.md)不同（该仪表板计算页面查看次数），该仪表板计算具有匹配活动的不同记录。 这两个仪表板衡量参与度的不同方面，因此其总数不能直接进行比较。
+
+## 按客户/购买群体/人员列出的参与度 {#engagement-accounts-buying-groups-people}
+
+圆形图将匹配的帐户、购买群组或人员划分为[!UICONTROL 已参与]和[!UICONTROL 未参与]类别。 中心图显示该图表的匹配记录的总数。
 
 ![按帐户和人员进行的参与](assets/engagement-accounts.png){width="500"}
 
-## 随着时间的推移，客户/购买组/参与人员
+## 随着时间的推移，客户/购买组/参与人员 {#engagement-over-time}
 
-这些折线图显示一段时间内客户或人员的参与级别。 通过将“已参与”和“未参与”的不同行与带有时间戳的水平轴一起可视化，您可以查明趋势和模式。 您可以将鼠标悬停在一行上以显示任何给定日期的精确量度。
+这些折线图显示一段时间内匹配帐户、购买组或人员的计数。 单独的行显示[!UICONTROL Engaged]和[!UICONTROL Not engaged]记录。 将鼠标悬停在一行上可查看给定日期的计数。
 
 ![在一段时间内按帐户和人员进行的参与](assets/engagement-accounts-over-time.png){width="500"}
 
-## 筛选数据
+## 筛选数据 {#filter-data}
 
 您可以按日期范围和属性筛选显示的数据。
 
-### 日期范围过滤器
+### 日期范围过滤器 {#date-range-filter}
 
 使用右上角的&#x200B;_[!UICONTROL 日期范围筛选器]_&#x200B;根据日期范围筛选数据。
 
@@ -71,7 +86,7 @@ ht-degree: 6%
 
 ![按属性筛选显示的数据](./assets/engagement-date-filter-custom.png){width="380"}
 
-### 属性过滤器
+### 属性过滤器 {#attribute-filter}
 
 单击左上角的&#x200B;_筛选器_ （![筛选器图标](../assets/do-not-localize/icon-filter.svg)）图标，以使用以下任一属性筛选显示的数据：
 
@@ -83,19 +98,19 @@ ht-degree: 6%
 
 ![按属性筛选显示的数据](./assets/engagement-dashboard-filters.png){width="500"}
 
-为要用于筛选数据的每个属性选择任意数量的值，然后单击&#x200B;**[!UICONTROL 应用]**。
+Select中每个属性的值数量与您要用于筛选数据的值数量相同，然后单击&#x200B;**[!UICONTROL 应用]**。
 
-## 使用数据
+## 使用数据 {#engage-with-data}
 
-要使用数据，请使用每个图表右上角的&#x200B;**...**&#x200B;菜单。
+要使用数据，请使用每个图表右上角的&#x200B;_更多_ ( **...** )菜单。
 
 ![参与仪表板数据 — 操作菜单](assets/engagement-action-menu.png){width="300"}
 
-### 穿透钻取
+### 穿透钻取 {#drill-through}
 
 对于圆形图，请选择&#x200B;**[!UICONTROL 穿透钻取]**&#x200B;以深入分析各个组参与数据。
 
-应用于仪表板的全局过滤器（数据范围和属性）会转移。 单击左上角的&#x200B;_筛选器_ （![筛选器图标](../assets/do-not-localize/icon-filter.svg)）图标以[更改穿透钻取视图的属性筛选器](#filter-the-data)。 使用右上角的日期范围选择器以[更改穿透钻取视图的日期范围](#date-range-filter)。
+应用于仪表板的全局过滤器（日期范围和属性）会转移。 单击左上角的&#x200B;_筛选器_ （![筛选器图标](../assets/do-not-localize/icon-filter.svg)）图标以[更改穿透钻取视图的属性筛选器](#filter-data)。 使用右上角的日期范围选择器以[更改穿透钻取视图的日期范围](#date-range-filter)。
 
 ![穿透钻取以访问图形数据](./assets/engagement-buying-groups-drill-through.png){width="700" zoomable="yes"}
 
@@ -103,9 +118,9 @@ ht-degree: 6%
 | ---------------------- | --------------------------- | -------------------- |
 | <li>帐户名称 <li>状态 <li>参与的人数（数字）<li>参与活动（数量） <li>上次参与（日期） | <li>购买群组 <li>帐户 <li>解决方案兴趣 <li>状态 <li>参与活动（数量） | <li>名称 <li>状态 <li>电子邮件（地址） <li>参与活动（数量） <li>上次参与（日期） |
 
-您可以单击右上角的&#x200B;**...**&#x200B;菜单图标，然后选择&#x200B;**[!UICONTROL 查看更多]**&#x200B;到[查看扩展数据和见解](#view-more)。
+您可以单击右上方的&#x200B;_更多_&#x200B;菜单图标( **...**)，然后选择&#x200B;**[!UICONTROL 查看更多]**&#x200B;以[查看扩展数据和见解](#view-more)。
 
-### 查看更多信息
+### 查看更多信息 {#view-more}
 
 选择&#x200B;**[!UICONTROL 查看更多]**&#x200B;以查看扩展数据和见解。
 
