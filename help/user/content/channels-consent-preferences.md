@@ -35,16 +35,23 @@ level_v2:
 topic_v2:
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 21fbce544faf291ad01a3301a9981add95442097
+source-git-commit: d6d06ea60fad744b200e8c6ab19c16efe8a23d24
 workflow-type: tm+mt
-source-wordcount: '415'
-ht-degree: 1%
+source-wordcount: '429'
+ht-degree: 0%
 ---
 # 同意渠道消息传递
 
 Adobe Journey Optimizer B2B Edition读取存储在Adobe Experience Platform XDM用户档案中的个人同意首选项，并在消息投放时强制执行这些首选项，作为应用程序的[治理控制](../admin/governance.md)的一部分。 在从渠道或下游消息提供商发送内容之前，会从投放中排除选择退出渠道的人员。
 
 以下部分介绍Journey Optimizer B2B Edition如何在消息发送时评估每个受支持渠道的同意。
+
+>[!NOTE]
+>
+>Journey Optimizer B2B Edition当前不支持以下与同意相关的功能：
+>
+>* AEP同意政策
+>* 营销首选属性(`consents.marketing.preferred`)
 
 ## 电子邮件 {#email}
 
@@ -58,6 +65,7 @@ Adobe Journey Optimizer B2B Edition读取存储在Adobe Experience Platform XDM�
 
 * 全局选择退出电子邮件的用户可以接收标记为可操作的电子邮件。
 * 不支持订阅级别的首选项。
+* 如果您还使用生产Marketo Engage实例，请参阅[将电子邮件选择退出与Marketo Engage保持一致](./opt-out-alignment.md)。
 
 若要查看已发送电子邮件的取消订阅活动，请参阅[电子邮件性能报表](../dashboards/email-performance-dashboard.md)。
 
@@ -92,10 +100,3 @@ Adobe Journey Optimizer B2B Edition读取存储在Adobe Experience Platform XDM�
 * 如果全局WhatsApp属性值(`consents.marketing.whatsApp.val`)存在，则将其用于同意评估。
 * 如果全局属性值不存在，但存在特定于发件人的条目，则将使用特定于发件人的条目进行同意评估。
 * 如果任一属性均不存在值，则将人员视为选择退出。
-
-## 不受支持 {#not-supported}
-
-Journey Optimizer B2B Edition当前不支持以下与同意相关的功能：
-
-* AEP同意政策
-* 营销首选属性(`consents.marketing.preferred`)

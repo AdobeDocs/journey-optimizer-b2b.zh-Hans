@@ -1,10 +1,10 @@
 ---
 user-guide-title: Journey Optimizer B2B Edition 文档
 user-guide-description: 了解 Adobe Journey Optimizer B2B Edition 以及如何使用它通过内置的生成式 AI 和行业领先的自动化来编排帐户及购买群组历程。
-source-git-commit: 81b4844bc7b333baaa2218639a542fefd512102f
+source-git-commit: d6d06ea60fad744b200e8c6ab19c16efe8a23d24
 workflow-type: tm+mt
-source-wordcount: '473'
-ht-degree: 78%
+source-wordcount: '480'
+ht-degree: 77%
 ---
 
 # Journey Optimizer B2B Edition 用户指南 {#user}
@@ -63,6 +63,9 @@ ht-degree: 78%
     + [外部节点](./journeys/external-nodes.md)
   + [历程详细信息](./journeys/journey-details.md)
 + 历程内容 {#journey-content}
+  + 渠道营销管理 {#channel-marketing}
+    + [同意概述](./content/channels-consent-preferences.md)
+    + [电子邮件选择退出对齐](./content/opt-out-alignment.md)
   + [短信渠道](./content/sms-authoring.md)
   + [WhatsApp 渠道](./content/whatsapp-authoring.md)
   + 电子邮件渠道 {#email-channel}
@@ -80,7 +83,6 @@ ht-degree: 78%
     + [Web体验设计](./content/web-experience-design.md)
     + [单页应用程序](./content/web-single-page-applications.md)
   + [自定义个性化令牌](./content/personalization-my-tokens.md)
-  + [同意首选项](./content/channels-consent-preferences.md)
 + Audiences {#audiences}
   + [Experience Platform受众](./audiences/account-audience-overview.md)
   + [定位外部受众](./audiences/target-external-audience.md)
