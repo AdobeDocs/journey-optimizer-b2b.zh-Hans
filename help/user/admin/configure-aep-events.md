@@ -1,6 +1,6 @@
 ---
-title: 选择体验事件和字段
-description: 选择Experience Platform事件和字段以根据客户行为在历程中触发实时决策。
+title: Select Experience事件和字段
+description: Select Experience Platform事件和字段，用于根据客户行为在历程中触发实时决策。
 feature: Setup, Integrations
 role: Admin
 solution: Journey Optimizer B2B Edition, Experience Platform
@@ -26,19 +26,19 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: b5346fc612e8664b7ddbbf40f07789d0c4069117
+source-git-commit: 1d739148fbf05e510451628fe49892c016211d1b
 workflow-type: tm+mt
-source-wordcount: '1639'
+source-wordcount: '1650'
 ht-degree: 12%
 ---
-# 选择体验事件和字段
+# Select Experience事件和字段
 
-管理员可以在Experience Event合并架构中选择特定的Adobe Experience Platform (AEP) [Experience Events](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/xdm/classes/experienceevent){target="_blank"}及其相关字段。 选择后，用户可以配置决策规则以侦听这些Experience事件，以基于近乎实时的事件数据启用动态和针对性的营销活动操作。
+管理员可以在Experience Event合并架构中选择特定的Adobe Experience Platform (AEP) [Experience Events](https://experienceleague.adobe.com/en/docs/experience-platform/xdm/classes/experienceevent){target="_blank"}及其相关字段。 选择后，用户可以配置决策规则以侦听这些Experience事件，以基于近乎实时的事件数据启用动态和针对性的营销活动操作。
 
 ![视频](../../assets/do-not-localize/icon-video.svg){width="30"} [观看视频概述](#overview-video)
 >[!PREREQUISITES]
 >
->在Journey Optimizer B2B Edition中使用Experience Event和字段需要启用配置文件的Experience Event架构。 有关详细信息，请参阅Experience Platform教程中的[启用实时客户个人资料](https://experienceleague.adobe.com/zh-hans/docs/platform-learn/getting-started-for-data-architects-and-data-engineers/enable-profiles){target="_blank"}。
+>在Journey Optimizer B2B Edition中使用Experience Event和字段需要启用配置文件的Experience Event架构。 有关详细信息，请参阅Experience Platform教程中的[启用实时客户个人资料](https://experienceleague.adobe.com/en/docs/platform-learn/getting-started-for-data-architects-and-data-engineers/enable-profiles){target="_blank"}。
 
 在历程中使用AEP Experience事件包括两个步骤：
 
@@ -47,7 +47,7 @@ ht-degree: 12%
 1. 在历程中，营销人员通过以下两种方式之一使用配置的事件：
 
    * 添加&#x200B;_侦听事件_&#x200B;节点，[选择体验事件](../journeys/listen-for-event-nodes.md#experience-events-account-people)以根据历程期间的实时事件活动触发历程进展。
-   * 添加&#x200B;_按人员拆分路径_&#x200B;节点，并在&#x200B;**[!UICONTROL Event history]**&#x200B;文件夹中的事件[&#128279;](../journeys/split-merge-paths-nodes.md#experience-event-history-filtering)上配置筛选器的路径。
+   * 添加&#x200B;_按人员拆分路径_&#x200B;节点，并在&#x200B;**[!UICONTROL Event history]**&#x200B;文件夹中的事件](../journeys/split-merge-paths-nodes.md#experience-event-history-filtering)上配置[筛选器的路径。
 
 >[!BEGINSHADEBOX]
 
@@ -69,7 +69,7 @@ ht-degree: 12%
 
 >[!NOTE]
 >
->为&#x200B;_[!UICONTROL Standard]_、_[!UICONTROL Relational]_&#x200B;或&#x200B;_[!UICONTROL Events]_&#x200B;选择XDM字段时，仅支持基本数据类型（字符串、整数、双精度浮点数和布尔值）。 不允许使用数组和对象。
+>为&#x200B;_[!UICONTROL Standard]_、_[!UICONTROL Relational]_&#x200B;或&#x200B;_[!UICONTROL Events]_&#x200B;选择XDM字段时，仅支持标量数据类型。 不允许使用数组、映射和对象。 有关支持的数据类型及其值限制，请参阅[支持的字段类型和限制](./xdm-field-management.md#field-types-limits)。
 
 >[!ENDSHADEBOX]
 
@@ -97,7 +97,7 @@ ht-degree: 12%
 
 要使体验事件可用于历程中的&#x200B;_侦听事件_&#x200B;节点，请选择该事件和支持的字段。
 
-1. 单击右上方的&#x200B;**[!UICONTROL 选择体验事件]**。
+1. 单击右上方的&#x200B;**[!UICONTROL Select体验事件]**。
 
    此时将显示事件详细信息页面。 在此页中，您可以选择事件类型和字段。
 
@@ -105,27 +105,27 @@ ht-degree: 12%
 
 1. 选择事件类型。
 
-   * 单击&#x200B;**[!UICONTROL 选择事件类型]**。
+   * 单击&#x200B;**[!UICONTROL Select事件类型]**。
 
    * 在对话框中，选择事件类型。
 
      使用&#x200B;_[!UICONTROL 搜索]_&#x200B;字段按名称筛选显示的列表。 使用&#x200B;**[!UICONTROL 仅显示选定字段]**&#x200B;滑块查看当前选择。
 
-     ![选择事件类型对话框](./assets/configurations-xdm-classes-select-event-type-dialog.png){width="450" zoomable="yes"}
+     ![Select事件类型对话框](./assets/configurations-xdm-classes-select-event-type-dialog.png){width="450" zoomable="yes"}
 
-   * 单击&#x200B;**[!UICONTROL 选择]**。
+   * 单击&#x200B;**[!UICONTROL Select]**。
 
 1. 为事件类型选择一个或多个字段。
 
-   * 单击&#x200B;**[!UICONTROL 选择字段]**。
+   * 单击&#x200B;**[!UICONTROL Select字段]**。
 
    * 在该对话框中，选择要用作匹配事件的约束条件的字段。
 
      使用&#x200B;_[!UICONTROL 搜索]_&#x200B;字段按名称筛选显示的列表。 使用&#x200B;**[!UICONTROL 仅显示选定字段]**&#x200B;滑块查看当前选择。
 
-     ![选择字段对话框](./assets/configurations-xdm-classes-select-fields-dialog.png){width="450" zoomable="yes"}
+     ![Select字段对话框](./assets/configurations-xdm-classes-select-fields-dialog.png){width="450" zoomable="yes"}
 
-   * 单击&#x200B;**[!UICONTROL 选择]**。
+   * 单击&#x200B;**[!UICONTROL Select]**。
 
 1. 在事件详细信息页面中，单击&#x200B;**[!UICONTROL 保存]**。
 
@@ -139,11 +139,11 @@ _[!UICONTROL 事件]_&#x200B;选项卡上的列表显示已保存的事件。
 
    ![单击“更多”菜单图标](./assets/configurations-xdm-classes-events-more-menu.png){width="500" zoomable="yes"}
 
-1. 单击&#x200B;**[!UICONTROL 编辑字段]**&#x200B;以打开&#x200B;_[!UICONTROL 选择字段]_&#x200B;对话框并添加更多字段。
+1. 单击&#x200B;**[!UICONTROL 编辑字段]**&#x200B;以打开&#x200B;_[!UICONTROL Select字段]_&#x200B;对话框并添加更多字段。
 
    您无法删除在发布使用此事件的历程后先前选择的字段。
 
-1. 单击&#x200B;**[!UICONTROL 选择]**&#x200B;以保存您的选择。
+1. 单击&#x200B;**[!UICONTROL Select]**&#x200B;保存您的选择。
 
 ### 删除事件 {#remove-an-event}
 
@@ -494,4 +494,4 @@ _[!UICONTROL 事件]_&#x200B;选项卡上的列表显示已保存的事件。
 
 ## 概述视频
 
->[!VIDEO](https://video.tv.adobe.com/v/3448693/?captions=chi_hans&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3448637/?learn=on)

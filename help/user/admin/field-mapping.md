@@ -1,6 +1,6 @@
 ---
 title: 默认XDM字段
-description: 查看在Adobe Experience Platform和Journey Optimizer B2B edition之间同步的默认属性字段。
+description: 查看在 Adobe Experience Platform 和 Journey Optimizer B2B Edition 之间同步的默认属性字段。
 feature: Data Management, Integrations
 role: User
 exl-id: 8c65fdec-e32d-4ba8-be7b-48522cc3dace
@@ -22,20 +22,18 @@ topic_v2:
     internal-label: Data management
 autotag-review: 2026-03-27T22:51:15.469Z
 TQID: https://experienceleague.adobe.com/7GJOfL-V3OmCfzdgBIMFSxxLgwpw2Yuk0iBbmModKqQ
-source-git-commit: 9baf03a1ddc1733385b0398ffadde8f548c431cc
+source-git-commit: 1d739148fbf05e510451628fe49892c016211d1b
 workflow-type: tm+mt
-source-wordcount: 1221
-ht-degree: 100%
-
+source-wordcount: '1242'
+ht-degree: 98%
 ---
-
 # 默认XDM字段
 
-帐户受众数据同时作为属性存储在XDM业务帐户和XDM业务人员类中。 数据定期在Adobe Experience Platform和Journey Optimizer B2B edition之间同步。 以下部分列出了缺省属性集。
+帐户受众数据同时作为属性存储在XDM业务帐户和XDM业务人员类中。 数据定期在 Adobe Experience Platform 和 Journey Optimizer B2B Edition 之间同步。 以下部分列出了默认属性集。 有关适用于这些字段和其他托管字段的数据类型和值限制，请参阅[支持的字段类型和限制](./xdm-field-management.md#field-types-limits)。
 
 >[!TIP]
 >
->您可以使用XDM业务帐户人员关系类在多对多关系中对XDM业务人员和XDM业务帐户类建模，如[Experience Platform XDM文档](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/xdm/tutorials/relationship-b2b){target="_blank"}中所述。
+>您可以使用XDM业务帐户人员关系类在多对多关系中对XDM业务人员和XDM业务帐户类建模，如[Experience Platform XDM文档](https://experienceleague.adobe.com/en/docs/experience-platform/xdm/tutorials/relationship-b2b){target="_blank"}中所述。
 
 >[!NOTE]
 >
@@ -58,10 +56,10 @@ ht-degree: 100%
 
 | [属性](https://github.com/adobe/xdm/blob/master/docs/reference/mixins/profile/b2b-person-details.schema.md){target="_blank"} | 显示名称 | Journey Optimizer B2B显示名称 | 数据类型 | 描述 |
 | --- | --- | --- | --- | --- |
-| `b2b.isMarketingSuspended` | 营销暂停指标 | 营销暂停 | 布尔值 | 该值指示人员营销是否暂停。 |
+| `b2b.isMarketingSuspended` | 营销暂停指标 | 营销暂停 | 布尔值 | 该值指示是否已暂停针对该人员的营销。 |
 | `b2b.marketingSuspendedCause` | 营销暂停原因 | 营销暂停原因 | 字符串 | 如果暂停了人员的营销，则此属性提供了原因。 |
 | `b2b.personStatus` | 人员状态 | 销售线索状态 | 字符串 | 记录人员当前营销/销售状态的字段。 |
-| `consents.marketing.email.reason` | 选择禁用原因 | 退订原因 | 字符串 | 与电子邮件选择退出关联的原因。 |
+| `consents.marketing.email.reason` | 选择禁用原因 | 退订原因 | 字符串 | 与电子邮件选择禁用关联的原因。 |
 | `consents.marketing.email.val` | 取消订阅 | 取消订阅 | 字符串 | 如果取消订阅为true（例如，值= 1），则将`consents.marketing.email.val`设置为(n)。 如果取消订阅为false（例如，值= 0），则将`consents.marketing.email.val`设置为null。 |
 | `extendedWorkDetails.jobTitle` | 职务 | 职务 | 字符串 | 人员的工作职位。 |
 | `faxPhone.number` | 数值 | 传真号码 | 字符串 | 传真电话号码。 |
@@ -91,9 +89,9 @@ ht-degree: 100%
 | `accountBillingAddress.city` | 城市 | 城市 | 字符串 | 帐单地址中使用的城市名称。 |
 | `accountBillingAddress.country` | 国家/地区 | 国家/地区 | 字符串 | 帐单地址中使用的政府管理地区的名称。 除`xdm:countryCode`外，它是一个自由形式的字段，可以包含任何语言的国家/地区名称。 |
 | `accountBillingAddress.postalCode` | 邮政编码 | 地址邮政编码 | 字符串 | 帐单地址所在位置的邮政编码。 并非所有国家/地区都提供邮政编码。 在某些国家/地区，它仅包含邮政编码的一部分。 |
-| `accountBillingAddress.region` | 区域 | 地址区域 | 字符串 | 帐单地址的地区、国家或地区部分。 |
+| `accountBillingAddress.region` | 区域 | 地址区域 | 字符串 | 计费地址的区域、县或地区部分。 |
 | `accountBillingAddress.state` | State | State | 字符串 | 帐单地址的省/市/自治区名称。 它是一个自由格式的字段。 |
-| `accountBillingAddress.street1` | 街道1 | 街道1 | 字符串 | 帐单地址的主要街道级别信息，通常包括公寓号、街道号和街道名称。 |
+| `accountBillingAddress.street1` | 街道1 | 街道1 | 字符串 | 计费地址的主要街道级别信息，通常包括公寓号、街道号和街道名称。 |
 | `accountName` | 名称 | 名称 | 字符串 | **必填字段** <br/>公司名称。 此字段最多可包含255个字符。 |
 | `accountOrganization.annualRevenue.amount` | 年收入 | 年收入 | 数值 | 估计的组织年收入金额。 |
 | `accountOrganization.industry` | 行业 | 行业 | 字符串 | 业界归功于该组织。 它是一个自由格式字段，建议在查询中使用结构化值或使用`xdm:classifier`属性。 |
@@ -107,7 +105,7 @@ ht-degree: 100%
 <!--
  ## XDM Business Opportunity attributes
 
-Additionally, opportunity data is stored as attributes in the XDM Business Opportunity class, which can be associated with the XDM Business Account class through a many-to-one relationship, as described in the [Experience Platform documentation](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/xdm/tutorials/relationship-b2b#relationship-field){target="_blank"}.
+Additionally, opportunity data is stored as attributes in the XDM Business Opportunity class, which can be associated with the XDM Business Account class through a many-to-one relationship, as described in the [Experience Platform documentation](https://experienceleague.adobe.com/en/docs/experience-platform/xdm/tutorials/relationship-b2b#relationship-field){target="_blank"}.
 
 | [Property](https://github.com/adobe/xdm/blob/master/docs/reference/adobe/experience/marketo/opportunity-marketo.schema.md){target="_blank"} | Display name | Journey Optimizer B2B display name | Data type | Description |
 | --- | --- | --- | --- | --- |
