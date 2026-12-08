@@ -1673,7 +1673,7 @@ Some edu specific content
 
 >[!AVAILABILITY]
 >
->此功能处于有限可用状态。 请联系 Adobe 代表以获取访问权限。
+>此功能处于限量发布阶段。 请联系 Adobe 代表以获取访问权限。
 
 使用`executionMetadata`动态捕获自定义键值对并将其存储到消息执行上下文中。
 
@@ -1695,7 +1695,7 @@ Some edu specific content
 
 **工作原理**
 
-从营销活动或历程中的渠道内容中选择任何元素，并使用个性化编辑器将`executionMetadata`帮助程序添加到此元素。
+Select营销活动或历程中的渠道内容中的任何元素，并使用个性化编辑器将`executionMetadata`帮助程序添加到此元素。
 
 >[!NOTE]
 >
