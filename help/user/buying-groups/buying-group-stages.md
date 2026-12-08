@@ -26,7 +26,7 @@ level_v2:
 topic_v2:
   - id: d9b663ab-b785-4c49-8fc3-d3dda520c908
     internal-label: Automated decisioning
-source-git-commit: 21fbce544faf291ad01a3301a9981add95442097
+source-git-commit: 77228c1dddcf4a22335b3c5725e996e40c61a9cd
 workflow-type: tm+mt
 source-wordcount: '2326'
 ht-degree: 2%
@@ -113,7 +113,7 @@ ht-degree: 2%
 
    在设置选项时，有一些内置的护栏和消息传送可帮助您避免在流程中发生逻辑错误。 您可以单击&#x200B;_[!UICONTROL 取消]_&#x200B;关闭对话框并返回&#x200B;_[!UICONTROL 阶段]_&#x200B;选项卡页，而不进行任何更改。
 
-1. 在&#x200B;_[!UICONTROL 选择阶段]_&#x200B;部分中，指定流的开始阶段和结束阶段：
+1. 在&#x200B;_[!UICONTROL Select阶段]_&#x200B;部分中，指定流的开始阶段和结束阶段：
 
    * **[!UICONTROL 进入点阶段]** （必需） — 为购买组商机指定一个或多个进入阶段。
 
@@ -232,7 +232,7 @@ Status - Live, Draft. If a draft stage model is Published, then its status is up
 
 对于您想要关联购买组阶段模型的每个现有解决方案兴趣，打开解决方案兴趣详细信息并添加模型。 当您[创建感兴趣的解决方案](./solution-interests.md#create-a-solution-interest)时，您还可以将模型添加到属性中。
 
-1. 选择&#x200B;_[!UICONTROL Solution interest]_&#x200B;选项卡。
+1. 在&#x200B;_[!UICONTROL Solution interest]_&#x200B;选项卡上Select。
 
 1. 使用以下方法之一打开要编辑的解决方案感兴趣的属性：
 
@@ -241,9 +241,9 @@ Status - Live, Draft. If a draft stage model is Published, then its status is up
 
    ![解决方案兴趣更多菜单](assets/solution-interests-more-menu.png){width="500" zoomable="no"}
 
-1. 选择&#x200B;**[!UICONTROL 购买组阶段模型]**&#x200B;以使用购买组阶段进度（可选）。
+1. Select **[!UICONTROL 购买组阶段模型]**&#x200B;以使用购买组阶段进度（可选）。
 
-   ![为感兴趣的解决方案选择购买组阶段模型](assets/solution-interest-edit-buying-group-stages-model.png){width="700" zoomable="yes"}
+   ![Select购买组针对解决方案兴趣的阶段模型](assets/solution-interest-edit-buying-group-stages-model.png){width="700" zoomable="yes"}
 
 1. 如果需要，请更改&#x200B;**[!UICONTROL 更新现有购买组]**&#x200B;设置。
 
@@ -345,7 +345,7 @@ Status - Live, Draft. If a draft stage model is Published, then its status is up
 
    * 若要对帐户&#x200B;**执行**&#x200B;操作，请选择&#x200B;**[!UICONTROL 更新购买团体阶段]**。
 
-   * 对于&#x200B;**[!UICONTROL 选择解决方案兴趣]**，请选择与购买组阶段模型关联的解决方案。
+   * 对于&#x200B;**[!UICONTROL Select解决方案兴趣]**，请选择与购买组阶段模型关联的解决方案。
 
    * 对于&#x200B;**[!UICONTROL 新阶段]**，请选择阶段以转换帐户。
 
@@ -367,7 +367,7 @@ Status - Live, Draft. If a draft stage model is Published, then its status is up
 
 1. 在右侧的节点属性中，为事件类型选择&#x200B;**[!UICONTROL 帐户]**。
 
-1. 对于&#x200B;**[!UICONTROL 选择帐户事件]**，请选择&#x200B;**[!UICONTROL 在购买小组阶段中更改]**。
+1. 对于&#x200B;**[!UICONTROL Select帐户事件]**，请选择&#x200B;**[!UICONTROL 在购买团体阶段中更改]**。
 
 1. 单击&#x200B;**[!UICONTROL 编辑事件]**&#x200B;并定义该事件的详细信息。
 
@@ -387,4 +387,4 @@ Status - Live, Draft. If a draft stage model is Published, then its status is up
 
 ## 概述视频
 
->[!VIDEO](https://video.tv.adobe.com/v/3448704/?captions=chi_hans&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3509253/?learn=on)

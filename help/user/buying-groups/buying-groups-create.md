@@ -1,6 +1,6 @@
 ---
 title: 创建购买组
-description: 通过在Journey Optimizer B2B edition中选择针对客户历程的解决方案兴趣和客户受众，创建自动购买组。
+description: 通过在Journey Optimizer B2B Edition中选择针对客户历程的解决方案兴趣和客户受众，创建自动购买组。
 feature: Buying Groups
 role: User
 exl-id: 60d0a5f3-cd12-4c36-bdc4-c37c4913ac0a
@@ -20,13 +20,11 @@ level_v2:
     internal-label: Beginner
 autotag-review: 2026-03-30T21:45:20.382Z
 TQID: https://experienceleague.adobe.com/qHzxSCz9m5JzAbc6g0v2y5m4nXs7O2-TALzA-PjA3GE
-source-git-commit: 9baf03a1ddc1733385b0398ffadde8f548c431cc
+source-git-commit: 77228c1dddcf4a22335b3c5725e996e40c61a9cd
 workflow-type: tm+mt
-source-wordcount: 281
+source-wordcount: '281'
 ht-degree: 3%
-
 ---
-
 # 创建购买群组
 
 创建购买组后，可在通过[解决方案兴趣](./solution-interests.md)进行的帐户历程中使用。
@@ -47,9 +45,9 @@ ht-degree: 3%
 
 ## 组件
 
-1. 选择要使用的每个组件：
+1. Select要使用的每个组件：
 
-   * **[!UICONTROL 感兴趣的解决方案]** — 从列表中选择感兴趣的解决方案。
+   * **[!UICONTROL 解决方案兴趣]** — 列表中的解决方案兴趣Select。
 
    * **[!UICONTROL 帐户受众]** — 单击#并从列表中选择帐户受众。
 
@@ -81,4 +79,4 @@ Remove a member of the buying group.
 
 ## 操作说明视频
 
->[!VIDEO](https://video.tv.adobe.com/v/3451771/?captions=chi_hans&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3509272/?captions=chi_hans&learn=on)

@@ -30,13 +30,11 @@ topic_v2:
     internal-label: Administration
 autotag-review: 2026-03-27T22:30:01.860Z
 TQID: https://experienceleague.adobe.com/csxH8-xWFB4SJT7s5Omra8tNnz4VsiJuNr3Ujzt-YC4
-source-git-commit: d7237ad4dfb17b8177315d942bb273422153ce23
+source-git-commit: d2a9548d3dd6c9b5e7b372399585d9586afe2091
 workflow-type: tm+mt
-source-wordcount: 1140
-ht-degree: 70%
-
+source-wordcount: '1327'
+ht-degree: 61%
 ---
-
 # XDM字段管理
 
 体验数据模型(XDM)字段是向[!DNL Journey Optimizer B2B Edition]应用程序提供数据的架构元素。 将XDM字段用作历程节点、购买群组中的过滤器和限制条件，并用于内容功能，如电子邮件个性化和条件内容。
@@ -57,6 +55,25 @@ Adobe Experience Platform (AEP)架构通常包含复杂层次结构中的许多�
 
    * 使用&#x200B;**[!UICONTROL 事件]**&#x200B;选项卡可[选择特定的AEP Experience Events及其关联字段](./configure-aep-events.md)以用于历程事件节点。
 
+## 支持的字段类型和限制 {#field-types-limits}
+
+[!DNL Journey Optimizer B2B Edition]将您选择的每个XDM字段映射到兼容的字段类型。 目标类型的限制可以比XDM架构更严格。 例如，XDM字符串字段没有默认长度限制，但[!DNL Journey Optimizer B2B Edition]将字符串值限制为255或2,000个字符。
+
+下表列出了支持的XDM类型以及适用于其值的限制：
+
+| XDM类型 | Journey Optimizer B2B Edition类型 | 限制 |
+| --- | --- | --- |
+| 字符串 | 字符串 | [默认XDM字段](./field-mapping.md)为255个字符。 其他托管字段为2,000个字符。 |
+| 数字（双精度） | 浮点值 | 小数值可能会四舍五入。 |
+| 整数、长、短、字节 | 整数 | -2,147,483,648至2,147,483,647 |
+| 布尔值 | 布尔值 | `true` 或 `false` |
+| 日期 | 日期 | 1000至9999年 |
+| 日期时间 | 日期时间 | 1000至9999年 |
+
+不支持对象、映射和数组类型。 枚举字段使用其基础类型的限制。 例如，字符串枚举字段使用字符串限制。
+
+对于人员自定义字符串属性，将裁剪超过2,000个字符的值。 帐户和机会同步拒绝超限值，错误为610。
+
 ## 字段选择
 
 >[!IMPORTANT]
@@ -65,6 +82,7 @@ Adobe Experience Platform (AEP)架构通常包含复杂层次结构中的许多�
 
 使用以下指南进行字段选择：
 
+* Select仅列出具有[支持的字段类型](#field-types-limits)的字段，并确保其值在每个类型的限制之内。
 * 仅当历程中使用架构后，您才能添加新字段。
 * 删除、重命名或更改字段类型可能会导致历程功能问题。 处理架构时请务必谨慎。
 * 请勿重命名或删除架构，或修改关系架构中的键。
@@ -95,13 +113,13 @@ Adobe Experience Platform (AEP)架构通常包含复杂层次结构中的许多�
 
 >[!NOTE]
 >
->字段必须首先是&#x200B;_托管_，然后才能是&#x200B;_可更新_。 您选择的&#x200B;_可更新字段_&#x200B;必须存在于用户提供的架构中。 您的架构可能不包括必填字段，系统定义的字段除外。
+>字段必须首先是&#x200B;_托管_，然后才能是&#x200B;_可更新_。 您选择的&#x200B;_可更新字段_&#x200B;必须存在于用户提供的架构中。 您的架构不得包含必填字段，系统定义的字段除外。
 
 #### 受管字段
 
 选择&#x200B;**[!UICONTROL 托管字段]**&#x200B;时，_选择字段_&#x200B;对话框将列出所有可配置的字段。
 
-1. 为每个XDM架构选择最多100个字段。
+1. 每个XDM架构最多Select 100个字段。
 
    使用&#x200B;_[!UICONTROL 搜索]_&#x200B;字段按名称筛选显示的列表。 使用&#x200B;**[!UICONTROL 仅显示选定字段]**&#x200B;滑块查看当前选择。
 
@@ -120,9 +138,9 @@ Adobe Experience Platform (AEP)架构通常包含复杂层次结构中的许多�
 >可更新字段的护栏：
 >
 >* 架构 — 架构必须使用B2B人员主身份(`b2b.personKey.sourceKey`)。 在XDM Individual Profile类中，架构中的任何必填字段都必须由系统定义，如`identityMap`或`personID`。
->* 数据集 — 请勿将已使用的数据集用于其他目的。 作为最佳实践，请专门创建用于存储可更新字段的专用数据集。 为每个XDM架构使用单独的数据集。
+>* 数据集 — 请勿将已使用的数据集用于其他目的。 作为最佳做法，请专门创建用于存储可更新字段的专用数据集。 为每个XDM架构使用单独的数据集。
 
-为个人资料创建数据集，并为企业帐户创建另一个数据集。 在配置过程中选择每个新数据集：
+为个体轮廓创建数据集，并为企业帐户创建另一个数据集。 在配置过程中选择每个新数据集：
 
 1. 对于&#x200B;**[!UICONTROL 数据集]**，请选择您创建的新数据源。
 
