@@ -131,7 +131,7 @@ Adobe Experience Platform (AEP)架构通常包含复杂层次结构中的许多�
 
 要选择通过&#x200B;**[!UICONTROL 更新帐户配置文件]**&#x200B;或&#x200B;**[!UICONTROL 更新人员配置文件]**&#x200B;历程操作修改的字段，请设置可更新字段。
 
-在配置可更新字段之前，它们必须驻留在自定义数据集中。 有关自定义数据集工作流的演练，请参阅[创建数据集并摄取数据](https://experienceleague.adobe.com/en/docs/journey-optimizer-learn/tutorials/data-management/create-datasets-and-ingest-data#){target="_blank"}，并使用&#x200B;**[!UICONTROL 从架构创建数据集]**&#x200B;选项。 此数据集用于隔离可更新字段。 所有可更新字段都必须在此数据集中。
+在配置可更新字段之前，它们必须驻留在自定义数据集中。 有关自定义数据集工作流的演练，请参阅[创建数据集并摄取数据](https://experienceleague.adobe.com/zh-hans/docs/journey-optimizer-learn/tutorials/data-management/create-datasets-and-ingest-data#){target="_blank"}，并使用&#x200B;**[!UICONTROL 从架构创建数据集]**&#x200B;选项。 此数据集用于隔离可更新字段。 所有可更新字段都必须在此数据集中。
 
 >[!IMPORTANT]
 >
@@ -152,7 +152,7 @@ Adobe Experience Platform (AEP)架构通常包含复杂层次结构中的许多�
 
 ### 关系架构
 
-关系架构允许您创建自定义数据类。 通过访问多个数据集，您可以创建专门针对您的数据需求定制的类。 在历程决策和电子邮件个性化中使用[关系架构](https://experienceleague.adobe.com/en/docs/experience-platform/xdm/schema/relational#)进行业务实体，如购买、许可和事件注册。 您最多可以选择20个架构，每个架构最多可以选择50个字段。
+关系架构允许您创建自定义数据类。 通过访问多个数据集，您可以创建专门针对您的数据需求定制的类。 在历程决策和电子邮件个性化中使用[关系架构](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/xdm/schema/relational#)进行业务实体，如购买、许可和事件注册。 您最多可以选择20个架构，每个架构最多可以选择50个字段。
 
 有多个功能支持使用配置的关系架构和字段：
 
