@@ -34,7 +34,7 @@ topic_v2:
 source-git-commit: 33d5362f38ad8230c124c787ec99f70ce63447c4
 workflow-type: tm+mt
 source-wordcount: '605'
-ht-degree: 9%
+ht-degree: 13%
 ---
 # Web参与仪表板
 
@@ -87,7 +87,7 @@ Select中每个属性的值数量与您要用于筛选数据的值数量相同�
 >[!CONTEXTUALHELP]
 >id="ajo-b2b_web_engagement_page_views_by_region"
 >title="按帐户区域划分的页面浏览量"
->abstract="按积极关联帐户的地理区域划分的页面查看计数。"
+>abstract="按活跃关联帐户的地理区域划分的页面浏览量。"
 
 此可视化图表按帐户区域显示具有有效帐户关联的视图的页面视图计数。 使用它可以比较各个区域的Web活动。 将鼠标悬停在图表中的条形图上可查看以下详细信息：
 
@@ -101,7 +101,7 @@ Select中每个属性的值数量与您要用于筛选数据的值数量相同�
 >[!CONTEXTUALHELP]
 >id="ajo-b2b_web_engagement_page_views_by_industry"
 >title="按帐户行业划分的页面浏览量"
->abstract="按积极关联帐户的行业分类列出的页面查看计数。"
+>abstract="按活跃关联帐户的行业分类划分的页面浏览量。"
 
 此可视化图表按帐户行业显示具有有效帐户关联的视图的页面查看计数。 使用它来比较各行业的Web活动。 将鼠标悬停在图表中的条形图上可查看以下详细信息：
 
